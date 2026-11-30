@@ -1,12 +1,6 @@
-#include <iostream>
-#include <stdexcept>
-using namespace std;
+#include "functions.hpp"
 
 int sumArray(const int arr[], int n) {
-    if (arr == nullptr || n <= 0) {
-        throw invalid_argument("Invalid array or size");
-    }
-
     int sum = 0;
 
     for (int i = 0; i < n; ++i) {
@@ -17,10 +11,6 @@ int sumArray(const int arr[], int n) {
 }
 
 int findMax(const int arr[], int n) {
-    if (arr == nullptr || n <= 0) {
-        throw invalid_argument("Invalid array or size");
-    }
-
     int maxValue = arr[0];
 
     for (int i = 1; i < n; ++i) {
@@ -33,10 +23,6 @@ int findMax(const int arr[], int n) {
 }
 
 void reverseArray(int arr[], int n) {
-    if (arr == nullptr || n <= 0) {
-        return;
-    }
-
     int left = 0;
     int right = n - 1;
 
@@ -51,10 +37,6 @@ void reverseArray(int arr[], int n) {
 }
 
 bool isSorted(const int arr[], int n) {
-    if (arr == nullptr || n <= 1) {
-        return true;
-    }
-
     for (int i = 1; i < n; ++i) {
         if (arr[i] < arr[i - 1]) {
             return false;
@@ -65,10 +47,6 @@ bool isSorted(const int arr[], int n) {
 }
 
 int countGreaterThanAverage(const int arr[], int n) {
-    if (arr == nullptr || n <= 0) {
-        throw invalid_argument("Invalid array or size");
-    }
-
     int sum = sumArray(arr, n);
     int count = 0;
 
@@ -79,41 +57,4 @@ int countGreaterThanAverage(const int arr[], int n) {
     }
 
     return count;
-}
-
-int main() {
-    int arr[] = {10, 25, 7, 40, 15, 30};
-    int n = sizeof(arr) / sizeof(arr[0]);
-
-    cout << "Array: ";
-
-    for (int i = 0; i < n; ++i) {
-        cout << arr[i] << " ";
-    }
-
-    cout << "\n\n";
-
-    cout << "Sum: "
-         << sumArray(arr, n) << endl;
-
-    cout << "Maximum: "
-         << findMax(arr, n) << endl;
-
-    cout << "Sorted: "
-         << (isSorted(arr, n) ? "Yes" : "No") << endl;
-
-    cout << "Greater than average: "
-         << countGreaterThanAverage(arr, n) << endl;
-
-    reverseArray(arr, n);
-
-    cout << "Reversed array: ";
-
-    for (int i = 0; i < n; ++i) {
-        cout << arr[i] << " ";
-    }
-
-    cout << endl;
-
-    return 0;
 }
