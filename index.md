@@ -19,6 +19,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 |:---:|-------|--------------|:----:|
 | 2 | Functions & Arrays | Five array functions in C++: sum, max, in-place reverse, sorted check, and counting elements above the average using only integer math | [view](https://github.com/magsudmammadovbahcesehir/magsudmammadovbahcesehir.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Maximum subarray sum solved three ways — O(n³), O(n²) and O(n) with Kadane's algorithm — plus a benchmark that measures how running time grows with n | [view](https://github.com/magsudmammadovbahcesehir/magsudmammadovbahcesehir.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 9 | Sorting | Selection sort and insertion sort (O(n²)), plus the merge step of merge sort and the partition step of quick sort (O(n log n)), timed on 20,000 random numbers | [view](https://github.com/magsudmammadovbahcesehir/magsudmammadovbahcesehir.github.io/tree/main/labs/lab09-sorting) |
 
 ---
 
