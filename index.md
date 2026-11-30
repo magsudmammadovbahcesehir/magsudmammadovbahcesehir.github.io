@@ -1,0 +1,46 @@
+---
+title: Magsud Mammadov
+---
+
+# Hi, I'm Magsud Mammadov 👋
+
+Computer Engineering student at **Bahçeşehir University**.
+This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
+
+**Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
+
+📫 [GitHub](https://github.com/magsudmammadovbahcesehir)
+
+---
+
+## 🧱 CMP2003 Labs
+
+| Lab | Topic | What I built | Code |
+|:---:|-------|--------------|:----:|
+| 2 | Functions & Arrays | Five array functions in C++: sum, max, in-place reverse, sorted check, and counting elements above the average using only integer math | [view](https://github.com/magsudmammadovbahcesehir/magsudmammadovbahcesehir.github.io/tree/main/labs/lab02-functions-arrays) |
+| 3 | Complexity Analysis | Maximum subarray sum solved three ways — O(n³), O(n²) and O(n) with Kadane's algorithm — plus a benchmark that measures how running time grows with n | [view](https://github.com/magsudmammadovbahcesehir/magsudmammadovbahcesehir.github.io/tree/main/labs/lab03-complexity-analysis) |
+
+---
+
+## 📈 Big-O cheat sheet (what I learned)
+
+| Structure / algorithm | Search | Insert | Delete |
+|---|:---:|:---:|:---:|
+| Array list | O(n) | O(n) | O(n) |
+| Linked list | O(n) | O(1) at the front | O(n) |
+| Stack / Queue | – | O(1) | O(1) |
+| Binary search (sorted array) | O(log n) | – | – |
+| Hash table | O(1) average | O(1) average | – |
+
+| Sort | Best | Worst |
+|---|:---:|:---:|
+| Selection sort | O(n²) | O(n²) |
+| Insertion sort | O(n) | O(n²) |
+| Merge sort | O(n log n) | O(n log n) |
+| Quick sort | O(n log n) | O(n²) |
+
+---
+
+## 💡 My favorite lab
+
+My favorite was **Lab 3 – Complexity Analysis**. Solving the same problem with an O(n³), an O(n²) and an O(n) algorithm and then timing them showed me how much the choice of algorithm matters: the cubic version becomes unusable very quickly, while Kadane's algorithm stays fast. The hardest part was understanding why a running sum that drops to zero or below can safely be thrown away.
